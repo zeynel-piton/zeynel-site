@@ -1,3 +1,23 @@
+* {
+    background-color: rgb(76, 149, 108);
+}
+
 .araybul {
-    height: 500px;
+    background-color: rgb(141, 30, 30);
+    padding: 0.5%;
+    height: 70px;
+    width: 43px;
+    border-radius: 3px;
+}
+
+.baslik {
+    color: rgb(44, 110, 73);
+    text-align: center;
+}
+
+.tanitim {
+    background-color: rgb(255, 201, 185);
+    color: rgb(254, 254, 227);
+    height: 200px;
+    width: 150px;
 }
